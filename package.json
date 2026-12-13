@@ -1,0 +1,29 @@
+{
+  "name": "dompetku",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DompetKu - personal daily expense tracker (IDR)",
+  "scripts": {
+    "build": "node build.mjs",
+    "sync": "npm run build && npx cap sync android",
+    "apk": "npm run sync && cd android && ./gradlew assembleRelease",
+    "open:android": "npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.2.0",
+    "@capacitor/app": "^9.0.2",
+    "@capacitor/core": "^9.2.0",
+    "@capacitor/ios": "^9.2.0",
+    "@capacitor/preferences": "^9.0.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.2.0",
+    "@fontsource/inter": "^5.3.2",
+    "esbuild": "^0.28.2",
+    "lucide": "^1.91.0",
+    "tailwindcss": "^3.4.19"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}
